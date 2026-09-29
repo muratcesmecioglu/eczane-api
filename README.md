@@ -5,7 +5,7 @@ A simple API to find pharmacy information by city and district in Turkey.
 ## API URL
 
 ```
-https://merry-palmier-479206.netlify.app/.netlify/functions/lookup
+https://nobetci-eczane-api.netlify.app/.netlify/functions/lookup
 ```
 
 ## How to Use
@@ -13,7 +13,7 @@ https://merry-palmier-479206.netlify.app/.netlify/functions/lookup
 ### Basic Request Format
 
 ```
-https://merry-palmier-479206.netlify.app/.netlify/functions/lookup?sehir={CITY}&ilce={DISTRICT}
+https://nobetci-eczane-api.netlify.app/.netlify/functions/lookup?sehir={CITY}&ilce={DISTRICT}
 ```
 
 Replace `{CITY}` and `{DISTRICT}` with actual Turkish city and district names.
@@ -26,9 +26,9 @@ Replace `{CITY}` and `{DISTRICT}` with actual Turkish city and district names.
 ### Examples
 
 ```
-https://merry-palmier-479206.netlify.app/.netlify/functions/lookup?sehir=istanbul&ilce=adalar
-https://merry-palmier-479206.netlify.app/.netlify/functions/lookup?sehir=ankara&ilce=çankaya
-https://merry-palmier-479206.netlify.app/.netlify/functions/lookup?sehir=izmir&ilce=bornova
+https://nobetci-eczane-api.netlify.app/.netlify/functions/lookup?sehir=istanbul&ilce=adalar
+https://nobetci-eczane-api.netlify.app/.netlify/functions/lookup?sehir=ankara&ilce=çankaya
+https://nobetci-eczane-api.netlify.app/.netlify/functions/lookup?sehir=izmir&ilce=bornova
 ```
 
 ## What You Get Back
